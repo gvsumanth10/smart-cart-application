@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Profile - Smart Cart</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+    <link rel="icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+</head>
+<body>
+            <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="/styles/logo_sc.png" alt="Smart Cart Logo"></a>
+        </div>
+        <div class="traditional-search-container">
+            <input type="text" id="product-search-input" placeholder="Search for products...">
+            <div id="search-results-container" class="search-results hidden">
+            </div>
+        </div>
+        <div class="nav-actions">
+            <a href="index.html" class="nav-icon" title="Home"><i class="fa-solid fa-house"></i></a>
+            <a href="profile.html" class="nav-icon" title="Profile"><i class="fa-solid fa-user"></i></a>
+            <a href="cart.html" id="cart-btn" class="nav-icon" title="View Cart">
+            <i class="fa-solid fa-cart-shopping"></i><span id="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="profile-container">
+            <h2>My Profile</h2>
+            <div class="profile-info">
+                <p><strong>Name:</strong> <span id="profile-name">Loading...</span></p>
+                <p><strong>Mobile:</strong> <span id="profile-mobile">Loading...</span></p>
+                <p><strong>Address:</strong> <span id="profile-address">Loading...</span></p>
+            </div>
+            <button id="logout-btn" class="logout-btn">Log Out</button>
+        </div>
+    </main>
+
+    <script src="scripts/api.js"></script>
+    <script src="scripts/auth.js"></script>
+</body>
+</html>

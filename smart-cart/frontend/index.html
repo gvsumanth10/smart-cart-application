@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Cart</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+    <link rel="icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="/styles/logo_sc.png" alt="Smart Cart Logo"></a>
+        </div>
+        <div class="traditional-search-container">
+            <input type="text" id="product-search-input" placeholder="Search for products...">
+            <div id="search-results-container" class="search-results hidden">
+            </div>
+        </div>
+        <div class="nav-actions">
+            <a href="index.html" class="nav-icon" title="Home"><i class="fa-solid fa-house"></i></a>
+            <a href="profile.html" class="nav-icon" title="Profile"><i class="fa-solid fa-user"></i></a>
+            <a href="cart.html" id="cart-btn" class="nav-icon" title="View Cart">
+            <i class="fa-solid fa-cart-shopping"></i><span id="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero-banner">
+            <div class="banner-text-right">
+                <span class="banner-headline">Just Name the Dish</span>
+                <span class="banner-tagline">
+                    Shop. Spend. Cook.<br>
+                    <span class="tagline-smarter">SMARTER.</span>
+                </span>
+            </div>
+        </section>
+
+        <section class="smart-search-section">
+            <form id="smart-cart-form">
+                <input type="text" id="smart-cart-input" placeholder="What dish are you cooking today? (e.g., 'Biriyani for 3 people')" required>
+                <div class="optimization-options">
+                    <label>
+                        <input type="radio" name="optimization_mode" value="Brand Preference" checked>
+                        Brand Preference
+                    </label>
+                    <label>
+                        <input type="radio" name="optimization_mode" value="Price Focused">
+                        Price Focused
+                    </label>
+                </div>
+                <!-- <button type="submit">Create Smart Cart</button>
+                <button type="button" id="toggle-smart-cart" class="secondary-button hidden">
+                        Show Last Cart
+                    </button> -->
+                <div class="form-buttons">
+                    <button type="submit">Create Smart Cart</button>
+                    <button type="button" id="toggle-smart-cart" class="secondary-button hidden">
+                        Show Last Cart
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- NEW: Category Filters Section -->
+        <section class="category-section">
+            <h2>Shop by Category</h2>
+            <div id="category-filters" class="category-filters">
+                <!-- Category buttons will be added here by JavaScript -->
+                <button class="category-btn active" data-category="all">All</button>
+            </div>
+        </section>
+
+        <section id="product-grid" class="product-grid">
+            </section>
+    </main>
+
+    <aside id="side-panel" class="side-panel">
+        <div id="side-panel-content">
+            </div>
+        <div class="side-panel-actions">
+            <button id="add-to-cart-btn">Add All to Cart</button>
+            <button id="cancel-btn" class="cancel-button">Cancel</button>
+        </div>
+    </aside>
+    
+    <div id="overlay" class="overlay"></div>
+
+    <script src="/scripts/api.js"></script>
+    <script src="/scripts/main.js"></script>
+</body>
+</html>

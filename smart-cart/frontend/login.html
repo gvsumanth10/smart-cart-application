@@ -1,0 +1,88 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Smart Cart</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+        <h1 class="logo">SmartCart</h1>
+        <h2>Welcome Back!</h2>
+        <p>Login to continue</p>
+        
+        <form id="login-form">
+            <div id="mobile-step">
+                <label for="mobile-number">Mobile Number</label>
+                <input type="tel" id="mobile-number" placeholder="+91 XXXXX XXXXX" required>
+                <button type="submit" id="send-otp-btn">Send OTP</button>
+            </div>
+            
+            <div id="otp-step" class="hidden">
+                <label for="otp-input">Enter OTP</label>
+                <input type="text" id="otp-input" placeholder="_ _ _ _ _ _">
+                <button type="button" id="verify-otp-btn">Login</button>
+            </div>
+            <p id="error-message" class="error-text"></p>
+        </form>
+    </div>
+
+    <script src="/scripts/api.js"></script>
+    <script src="/scripts/auth.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Smart Cart</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="shortcut icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+    <link rel="icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+        <div id="mobile-step">
+            <div class="logo auth-logo">
+                <img src="/styles/logo_sc.png" alt="Smart Cart Logo">
+            </div>
+            <!-- <h1 class="logo auth-logo">SmartCart</h1> -->
+            <h2>Login to your account</h2>
+            <p>Enter your mobile number to receive a one-time password (OTP).</p>
+            
+            <form id="login-form">
+                <label for="mobile-number">Mobile Number</label>
+                <div class="mobile-input-wrapper">
+                    <span>🇮🇳 +91</span>
+                    <input type="tel" id="mobile-number" placeholder="98765 43210" required maxlength="10">
+                </div>
+                <button type="submit" id="send-otp-btn">Continue</button>
+            </form>
+        </div>
+        
+        <div id="otp-step" class="hidden">
+            <div class="logo auth-logo">
+                <img src="/styles/logo_sc.png" alt="Smart Cart Logo">
+            </div>
+            <!-- <h1 class="logo auth-logo">SmartCart</h1> -->
+            <h2>Verify your account</h2>
+            <p>Enter the 6-digit code sent to your phone.</p>
+
+            <form id="otp-form">
+                <label for="otp-input">Verification Code</label>
+                <input type="text" id="otp-input" placeholder="_ _ _ _ _ _" maxlength="6">
+                <button type="button" id="verify-otp-btn">Verify & Login</button>
+                <p id="error-message" class="error-text"></p>
+            </form>
+        </div>
+    </div>
+
+    <script src="/scripts/api.js"></script>
+    <script src="/scripts/auth.js"></script>
+</body>
+</html>

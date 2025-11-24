@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - Smart Cart</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="shortcut icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+    <link rel="icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html"><img src="/styles/logo_sc.png" alt="Smart Cart Logo"></a>
+        </div>
+        <div class="traditional-search-container">
+            <input type="text" id="product-search-input" placeholder="Search for products...">
+            <div id="search-results-container" class="search-results hidden">
+            </div>
+        </div>
+        <div class="nav-actions">
+            <a href="index.html" class="nav-icon" title="Home"><i class="fa-solid fa-house"></i></a>
+            <a href="profile.html" class="nav-icon" title="Profile"><i class="fa-solid fa-user"></i></a>
+            <a href="cart.html" id="cart-btn" class="nav-icon" title="View Cart">
+            <i class="fa-solid fa-cart-shopping"></i><span id="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-items-container">
+            </div>
+        <div class="cart-summary">
+            <p>Total: <span id="cart-total">₹0.00</span></p>
+            <button id="place-order-btn">Place Order</button>
+        </div>
+    </main>
+
+    <div id="order-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h3>Order Placed Successfully! ✅</h3>
+            <p>Your order will be delivered to:</p>
+            <div id="user-details">
+                <strong id="user-name-modal"></strong>
+                <p id="user-address-modal"></p>
+                <p id="user-mobile-modal"></p>
+            </div>
+            <p>Estimated Delivery: <strong>15-20 Minutes</strong></p>
+            <button id="close-modal-btn">Close</button>
+        </div>
+    </div>
+
+    <script src="scripts/api.js"></script>
+    <script src="scripts/cart.js"></script>
+    <!-- <script src="scripts/main.js"></script> -->
+</body>
+</html>

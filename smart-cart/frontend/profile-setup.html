@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Profile - Smart Cart</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="shortcut icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+    <link rel="icon" href="/styles/favicon-32x32.png" type="image/x-icon">
+</head>
+<body class="auth-body">
+
+    <div class="auth-container">
+        <div class="logo auth-logo">
+            <img src="/styles/logo_sc.png" alt="Smart Cart Logo">
+        </div>
+        <!-- <h1 class="logo">SmartCart</h1> -->
+        <h2>Just one more step...</h2>
+        <p>Let's set up your profile.</p>
+        
+        <form id="profile-form">
+            <label for="user-name">Full Name</label>
+            <input type="text" id="user-name" required>
+            
+            <label for="user-address">Delivery Address</label>
+            <textarea id="user-address" rows="3" required></textarea>
+            
+            <button type="submit" id="save-profile-btn">Save & Continue</button>
+            <p id="error-message" class="error-text"></p>
+        </form>
+    </div>
+
+    <script src="/scripts/api.js"></script>
+    <script src="/scripts/auth.js"></script>
+</body>
+</html>
